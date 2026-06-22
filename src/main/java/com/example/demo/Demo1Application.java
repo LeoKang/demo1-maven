@@ -12,5 +12,8 @@ public class Demo1Application {
         CoffeeMaker coffeeMaker = new CoffeeMaker();
         coffeeMaker.setCoffeeMachine(new DripCoffeeMachine());
         coffeeMaker.makeCoffee();
+
+        coffeeMaker.setCoffeeMachine(new EspressoMachine());
+        coffeeMaker.makeCoffee();
     }
 }
